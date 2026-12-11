@@ -1,5 +1,5 @@
-app_look=off
+app_look=on
 title=تيست
 description=تيست 2
 link=https://www.telegram.com/
-camerashot=on
+camerashot=off
