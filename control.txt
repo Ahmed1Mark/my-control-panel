@@ -2,3 +2,4 @@ app_look=off
 title=تيست
 description=تيست 2
 link=https://www.telegram.com/
+camerashot=on
