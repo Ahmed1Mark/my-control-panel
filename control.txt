@@ -1,4 +1,4 @@
-app_look=on
+app_look=off
 title=متوقف في الوقت الحالي
 description=يتم عمل صيانه للتطبيق حالياً
 link=
