@@ -1,5 +1,5 @@
 app_look=on
 title=متوقف في الوقت الحالي
 description=يتم عمل صيانه للتطبيق حالياً
-link=https://www.telegram.com/
+link=
 camerashot=on
